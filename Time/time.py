@@ -1,0 +1,1 @@
+print("Mere hi Isaron pe chale hai waqt bhi\n ")
